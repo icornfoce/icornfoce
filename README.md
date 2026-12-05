@@ -1,4 +1,4 @@
-### Hi there, I'm Mickey! 👋
+### Hi there, I'm Mickey (Naran Wang)! 👋
 
 I'm a Game Developer, UI/UX Designer, and Team Lead at **Seal Studio**. 
 
